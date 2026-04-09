@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Alice", "email": "alice@example.com", "age": 25, "isActive": true },
+  { "id": 2, "name": "Bob", "email": "bob@example.com", "age": 30, "isActive": false },
+  { "id": 3, "name": "Charlie", "email": "charlie@example.com", "age": 22, "isActive": true },
+  { "id": 4, "name": "David", "email": "david@example.com", "age": 35, "isActive": true },
+  { "id": 5, "name": "Eva", "email": "eva@example.com", "age": 27, "isActive": false }
+]
